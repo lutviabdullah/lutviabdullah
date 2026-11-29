@@ -1,7 +1,7 @@
 # Hi, I'm Lutvi Abdullah!
 
 <div align="center">
-  <h3>Digital Health (Nutrition) Analyst & Computer Science Student </h3>
+  <h3>Digital Health Analyst & Computer Science Student </h3>
   
   <p>🥙Visit My Website🥙</p>
   <a href="https://sites.google.com/view/lutviabdullah">
