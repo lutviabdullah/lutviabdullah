@@ -3,9 +3,9 @@
 <div align="center">
   <h3>Digital Public Health Researcher & Computer Science Student </h3>
   
-  <p>🥙Visit My Website🥙</p>
-  <a href="https://sites.google.com/view/lutviabdullah">
-    <img src="https://img.shields.io/badge/🧠_My Portfolio-4285F4?style=flat-square&logoColor=white" alt="https://sites.google.com/view/lutviabdullah" />
+  <p>Visit My Website</p>
+  <a href="https://lutviabdullah.github.io/">
+    <img src="https://img.shields.io/badge/🧠_My Portfolio-4285F4?style=flat-square&logoColor=white" alt="https://lutviabdullah.github.io/"/>
   </a>
 </div>
 
