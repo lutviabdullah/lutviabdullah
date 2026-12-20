@@ -172,4 +172,14 @@ flowchart LR
 <div align="center">
 
 <!-- 🌙 High-Contrast Dark Mode Streak Card in Botanical Telemetry Colors -->
-<img src="
+<img src="https://streak-stats.demolab.com/?user=lutviabdullah&hide_border=true&background=0D1117&stroke=2E6F5E&ring=D97742&fire=D97742&currStreakNum=FAF9F6&sideNums=FAF9F6&currStreakLabel=6EE7B7&sideLabels=A7B7B2&dates=A7B7B2" alt="GitHub Streak"/>
+
+<br/><br/>
+
+**Science. Strategy. Technology. Human Behavior.** 🌱💻  
+<sub>Built with curiosity, clean data, warm tea, and a soft spot for human & planetary well-being ✨</sub>
+
+<!-- 🌊 Matching Footer Wave -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:D97742,45:2E6F5E,100:182622" alt="Footer Wave"/>
+
+</div>
